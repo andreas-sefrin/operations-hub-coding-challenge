@@ -9,7 +9,7 @@
   "forwardPorts": [4200, 5146],
   "portsAttributes": {
     "4200": {
-      "label": "Angular app",
+      "label": "React app",
       "onAutoForward": "openPreview"
     },
     "5146": {
@@ -22,7 +22,7 @@
     "vscode": {
       "extensions": [
         "ms-dotnettools.csharp",
-        "Angular.ng-template",
+        "dsznajder.es7-react-js-snippets",
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode"
       ]

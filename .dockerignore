@@ -2,6 +2,5 @@
 **/obj/
 web/node_modules/
 web/dist/
-web/.angular/
 .git/
 .DS_Store

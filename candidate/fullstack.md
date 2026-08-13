@@ -2,11 +2,11 @@
 
 ## Context
 
-The application already supports creating incidents in the Angular UI and the .NET API.
+The application already supports creating incidents in the React UI and the .NET API.
 
 A first pass of the asset-specific component flow is already scaffolded in both layers. It works partially, but the implementation is intentionally basic and contains at least one correctness issue.
 
-The Angular form has partial validation. The API endpoint deliberately performs no request validation.
+The React form has partial validation. The API endpoint deliberately performs no request validation.
 
 ## Task
 
@@ -27,7 +27,7 @@ That should include:
 
 ### 2. Implement reusable incident validation
 
-The Angular form applies some validation, but the API endpoint deliberately applies none. Implement the incident business rules in both layers. The API must not rely on the UI for validation.
+The React form applies some validation, but the API endpoint deliberately applies none. Implement the incident business rules in both layers. The API must not rely on the UI for validation.
 
 #### Business rules
 
@@ -38,7 +38,7 @@ The Angular form applies some validation, but the API endpoint deliberately appl
 - `plannedEndAt`, when set, must not be earlier than `startsAt`.
 - When both are set, `plannedEndAt` must not be later than `endsAt`.
 
-Show understandable validation feedback in the Angular form and reject invalid API requests server-side. Keep the validation reusable and independently testable; do not leave the rules embedded only in a page component or controller.
+Show understandable validation feedback in the React form and reject invalid API requests server-side. Keep the validation reusable and independently testable; do not leave the rules embedded only in a page component or controller.
 
 ### 3. Make one or two focused improvements
 
@@ -55,7 +55,7 @@ Examples could include:
 
 - The component-options flow works on initial page load and after asset changes; stale or invalid component state is not left behind.
 - The UI communicates loading, empty, error, and validation states clearly.
-- The Angular form and API enforce every incident business rule above.
+- The React form and API enforce every incident business rule above.
 - Invalid API requests receive a client-error response; valid incident creation continues to work.
 - Do **not** add the component value to `POST /api/incidents`.
 

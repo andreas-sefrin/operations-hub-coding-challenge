@@ -1,10 +1,10 @@
 # Operations Hub Full-Stack Challenge
 
-This repository targets a single **full-stack (.NET + Angular)** coding challenge. It stays intentionally small so candidates can understand the codebase quickly, then spend most of their time improving an existing implementation instead of building a feature from scratch.
+This repository targets a single **full-stack (.NET + React)** coding challenge. It stays intentionally small so candidates can understand the codebase quickly, then spend most of their time improving an existing implementation instead of building a feature from scratch.
 
 ## What this repo is for
 
-The challenge centers on the incident creation flow in the Angular app and ASP.NET Core API. The scaffold is intentionally functional but basic. It includes a small correctness bug and a few weak spots so candidates have to analyze the current implementation, improve the critical path, and decide what is worth fixing inside a timebox.
+The challenge centers on the incident creation flow in the React app and ASP.NET Core API. The scaffold is intentionally functional but basic. It includes a small correctness bug and a few weak spots so candidates have to analyze the current implementation, improve the critical path, and decide what is worth fixing inside a timebox.
 
 It is designed to evaluate:
 
@@ -23,9 +23,8 @@ It is designed to evaluate:
 | ----------------------------- | ------------------------------------------------------------------- |
 | `src/OperationsHub.Api`       | Small ASP.NET Core API with in-memory data for assets and incidents |
 | `src/OperationsHub.Api.Tests` | Backend unit tests                                                  |
-| `web`                         | Angular app for the incident creation flow                          |
+| `web`                         | React app for the incident creation flow                          |
 | `candidate`                   | Candidate-facing challenge brief                                    |
-| `internal`                    | Internal plan and reviewer notes                                    |
 
 ## Requirements
 
@@ -55,7 +54,7 @@ The devcontainer already provides:
 
 - **.NET 10 SDK**
 - **Node 24**
-- forwarded ports for the API and Angular app
+- forwarded ports for the API and React app
 
 ## Setup
 
@@ -84,7 +83,7 @@ npm install
 npm start
 ```
 
-The Angular app proxies `/api/*` calls to the local API.
+The React app proxies `/api/*` calls to the local API.
 
 ### Devcontainer (optional)
 
@@ -94,7 +93,7 @@ It provides:
 
 - .NET 10 SDK
 - Node 24
-- forwarded ports for the API and Angular app
+- forwarded ports for the API and React app
 - automatic `dotnet restore` and `npm ci` on first container creation
 
 After opening the repo in the devcontainer, use:
@@ -108,16 +107,6 @@ npm run start:container
 ## Challenge files
 
 - Candidate brief: `candidate/fullstack.md`
-- Internal plan: `internal/challenge-redesign-plan.md`
-- Internal review notes: `internal/fullstack-review.md`
-
-## Sharing with candidates
-
-When using this repo for a real assessment:
-
-1. Copy the repository or create a dedicated branch.
-2. Share `candidate/fullstack.md`.
-3. Remove the `internal/` directory before handing it to the candidate.
 
 ## Notes
 

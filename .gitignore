@@ -1,7 +1,6 @@
 **/bin/
 **/obj/
 web/node_modules/
-web/.angular/
 web/dist/
 .devcontainer/devcontainer-lock.json
 .DS_Store

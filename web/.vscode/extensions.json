@@ -1,4 +1,4 @@
 {
-  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=827846
-  "recommendations": ["angular.ng-template"]
+  // React and TypeScript language support is built into VS Code.
+  "recommendations": ["dsznajder.es7-react-js-snippets"]
 }
