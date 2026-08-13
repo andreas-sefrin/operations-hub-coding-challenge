@@ -25,7 +25,6 @@ It is designed to evaluate:
 | `src/OperationsHub.Api.Tests` | Backend unit tests                                                  |
 | `web`                         | Angular app for the incident creation flow                          |
 | `candidate`                   | Candidate-facing challenge brief                                    |
-| `internal`                    | Internal plan and reviewer notes                                    |
 
 ## Requirements
 
@@ -108,16 +107,6 @@ npm run start:container
 ## Challenge files
 
 - Candidate brief: `candidate/fullstack.md`
-- Internal plan: `internal/challenge-redesign-plan.md`
-- Internal review notes: `internal/fullstack-review.md`
-
-## Sharing with candidates
-
-When using this repo for a real assessment:
-
-1. Copy the repository or create a dedicated branch.
-2. Share `candidate/fullstack.md`.
-3. Remove the `internal/` directory before handing it to the candidate.
 
 ## Notes
 
